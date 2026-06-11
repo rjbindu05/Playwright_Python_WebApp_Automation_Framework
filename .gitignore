@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+build/
+dist/
+pip-wheel-metadata/
+.mypy_cache/
+
+# Testing
+.pytest_cache/
+playwright-report/
+test-results/
+.cache/
+coverage/
+
+# Environment
+venv/
+.venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Playwright
+.playwright/
+
+# Credentials (NEVER COMMIT)
+pythonPlaywrightProject/playwright1/data/credentials.json
+
