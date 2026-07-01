@@ -1,4 +1,4 @@
-from project1.playwright1.pageObjects.dashboard import DashboardPage
+from pageObjects.dashboard import DashboardPage
 
 
 class LoginPage:

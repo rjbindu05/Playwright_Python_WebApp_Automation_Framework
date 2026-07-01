@@ -1,4 +1,4 @@
-from project1.playwright1.pageObjects.orderHistory import OrderHistoryPage
+from pageObjects.orderHistory import OrderHistoryPage
 
 
 class DashboardPage:

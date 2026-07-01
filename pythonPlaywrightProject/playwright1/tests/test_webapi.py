@@ -3,8 +3,8 @@ import os
 
 import pytest
 from playwright.sync_api import Playwright
-from project1.playwright1.pageObjects.login import LoginPage
-from project1.playwright1.utils.apiBase import APIUtils
+from pageObjects.login import LoginPage
+from utils.apiBase import APIUtils
 
 # Get the directory of the current test file
 current_dir = os.path.dirname(os.path.abspath(__file__))

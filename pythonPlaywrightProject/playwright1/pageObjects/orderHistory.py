@@ -1,4 +1,4 @@
-from project1.playwright1.pageObjects.orderDetails import OrderDetailsPage
+from pageObjects.orderDetails import OrderDetailsPage
 
 class OrderHistoryPage:
     def __init__(self, page):
